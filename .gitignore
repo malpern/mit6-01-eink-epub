@@ -1,0 +1,9 @@
+# Heavy / regenerable artifacts — keep the repo lean
+.venv/
+extracted/
+logs/
+build/
+*.pyc
+__pycache__/
+
+# Keep: scripts/, epub/, images/, report/, README.md, requirements.txt, source/
